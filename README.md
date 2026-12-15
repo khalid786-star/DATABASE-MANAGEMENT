@@ -12,24 +12,21 @@ The repository is organized into three database tracks:
 
 ## Technologies Used
 
-- SQL (SQLite / PostgreSQL compatible syntax)
-- JavaScript (Node.js for running the MongoDB CRUD simulation)
+- SQL / RDBMS (`SQL-RDBMS/` — DDL, DML, and JOIN queries)
+- PostgreSQL (`PostgreSQL/` — query syntax and relational clauses)
+- MongoDB (`Mongodb/` — document structure and local collection simulation script)
 
 ## Running the Examples
 
 ### SQL Scripts
-You can run the `.sql` files in order using SQLite, PostgreSQL (`psql`), or DB Browser for SQLite:
+You can run the `.sql` files in order using PostgreSQL (`psql`) or another standard SQL RDBMS client:
 
 1. Run `SQL-RDBMS/DDL-Commands/create_student_tables.sql` to create the `departments` and `students` tables.
 2. Run `SQL-RDBMS/DML-Commands/student_crud_queries.sql` to insert, query, update, and test deleting records.
 3. Run `SQL-RDBMS/Joins/student_course_joins.sql` to view joined department marks and averages.
 
 ### MongoDB Simulation Script
-Requires Node.js installed:
-
-```bash
-node Mongodb/Mini-Database-Programs/student_collection.js
-```
+Review `Mongodb/Mini-Database-Programs/student_collection.js` as a standalone in-memory JavaScript reference modeling insert, find, update, and delete document operations without requiring a running MongoDB server.
 
 ## Current Limitations & Planned Additions
 
