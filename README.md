@@ -1,34 +1,33 @@
-﻿# Database Management
+﻿# Database Management Practicals
 
-Personal SQL and database practice workspace built during my diploma and computer science coursework. I use this repository to organize relational and NoSQL concepts side by side and keep tested example queries in one place.
+SQL, PostgreSQL, and MongoDB practice queries organized by database topic for Diploma CSE coursework.
 
-## What Is Included
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 
-The repository is organized into three database tracks:
+## Languages
 
-- `SQL-RDBMS/` — Table creation with constraints (`DDL-Commands/create_student_tables.sql`), CRUD operations (`DML-Commands/student_crud_queries.sql`), and `INNER JOIN` / `LEFT JOIN` aggregation queries (`Joins/student_course_joins.sql`).
-- `PostgreSQL/` — Topic folders for clauses, joins, functions, triggers, and basic `SELECT` queries (`SELECT-Command/basic_queries.sql`).
-- `Mongodb/` — Document topic folders plus an in-memory JavaScript simulation of MongoDB CRUD operations (`Mini-Database-Programs/student_collection.js`).
+- SQL
+- PostgreSQL
+- JavaScript *(MongoDB collection simulation)*
 
-## Technologies Used
+## Topics & Subtopics
 
-- SQL / RDBMS (`SQL-RDBMS/` — DDL, DML, and JOIN queries)
-- PostgreSQL (`PostgreSQL/` — query syntax and relational clauses)
-- MongoDB (`Mongodb/` — document structure and local collection simulation script)
+**SQL-RDBMS**
+- DDL Commands (`SQL-RDBMS/DDL-Commands/create_student_tables.sql`)
+- DML Commands (`SQL-RDBMS/DML-Commands/student_crud_queries.sql`)
+- Joins (`SQL-RDBMS/Joins/student_course_joins.sql`)
 
-## Running the Examples
+**PostgreSQL**
+- SELECT Command (`PostgreSQL/SELECT-Command/basic_queries.sql`)
 
-### SQL Scripts
-You can run the `.sql` files in order using PostgreSQL (`psql`) or another standard SQL RDBMS client:
+**Mongodb**
+- Mini Database Programs (`Mongodb/Mini-Database-Programs/student_collection.js`)
 
-1. Run `SQL-RDBMS/DDL-Commands/create_student_tables.sql` to create the `departments` and `students` tables.
-2. Run `SQL-RDBMS/DML-Commands/student_crud_queries.sql` to insert, query, update, and test deleting records.
-3. Run `SQL-RDBMS/Joins/student_course_joins.sql` to view joined department marks and averages.
+## How to Run
 
-### MongoDB Simulation Script
-Review `Mongodb/Mini-Database-Programs/student_collection.js` as a standalone in-memory JavaScript reference modeling insert, find, update, and delete document operations without requiring a running MongoDB server.
-
-## Current Limitations & Planned Additions
-
-- Many topic subdirectories (`PL-SQL-Cursors`, `Triggers`, `PostgreSQL/PLPGSQL-*`, and `Mongodb/Aggregation-Operations`) currently hold `.gitkeep` placeholders and will be populated progressively with tested query examples.
-- The `Mongodb` script uses plain JavaScript arrays to model CRUD behavior locally without requiring a running MongoDB server.
+1. Clone or download the repository.
+2. Run the `.sql` files in `SQL-RDBMS/` in order (`DDL-Commands`, then `DML-Commands`, then `Joins`) inside PostgreSQL (`psql`) or another standard SQL RDBMS client.
+3. Execute `PostgreSQL/SELECT-Command/basic_queries.sql` in `psql` or pgAdmin.
+4. Review `Mongodb/Mini-Database-Programs/student_collection.js` as a standalone in-memory reference for MongoDB CRUD operations.
