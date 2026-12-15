@@ -1,0 +1,12 @@
+﻿.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+node_modules/
+_BACKUPS/

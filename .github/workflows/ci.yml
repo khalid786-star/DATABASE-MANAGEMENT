@@ -1,0 +1,29 @@
+﻿name: Repository Structure & Syntax Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: Check docs and syntax
+        run: |
+          test -f README.md
+          test -f .gitignore
+          python3 -c '
+          import os, xml.etree.ElementTree as ET
+          for root, _, files in os.walk("."):
+              if "/.git" in root: continue
+              for fn in files:
+                  if fn.endswith(".xml"):
+                      ET.parse(os.path.join(root, fn))
+          print("XML check passed")
+          '
